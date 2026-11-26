@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Mr. Beans Cafe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="brand">
+           <img src="Mr.BeansCafe.jpeg" alt="Mr. Beans Cafe Logo">
+        </a>
+
+        <nav>
+            <ul class="nav-links">
+                 <li><a href="index.html">Home</a></li>
+                <li><a class="active" href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="programs.html">Programs</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-heading">
+            <h1>Our Menu</h1>
+            <p>Discover our delicious drinks and food!</p>
+        </section>
+
+        <section class="content-section">
+
+            <h2>Coffee</h2>
+            <div class="card-grid">
+                <div class="menu-card">
+                    <h3>Americano</h3>
+                    <p>Classic and freshly brewed coffee.</p>
+                    <p class="price">₱90</p>
+                </div>
+
+                <div class="menu-card">
+                    <h3>Cafe Latte</h3>
+                    <p>Coffee mixed with steamed milk.</p>
+                    <p class="price">₱110</p>
+                </div>
+
+                <div class="menu-card">
+                    <h3>Mocha</h3>
+                    <p>Coffee with a chocolate flavor.</p>
+                    <p class="price">₱120</p>
+                </div>
+            </div>
+
+            <h2>Non-Coffee</h2>
+            <div class="card-grid">
+                <div class="menu-card">
+                    <h3>Classic Milk Tea</h3>
+                    <p>Milk tea with chewy pearls.</p>
+                    <p class="price">₱95</p>
+                </div>
+
+                <div class="menu-card">
+                    <h3>Strawberry Frappe</h3>
+                    <p>A sweet and refreshing drink.</p>
+                    <p class="price">₱125</p>
+                </div>
+
+                <div class="menu-card">
+                    <h3>Java Chip Frappe</h3>
+                    <p>A cold coffee drink with chocolate chips.</p>
+                    <p class="price">₱135</p>
+                </div>
+                
+                 <div class="menu-card">
+                    <h3>Iced Matcha</h3>
+                    <p>Rich, creamy, and refreshing matcha</p>
+                    <p class="price">₱100</p>
+                </div>
+            </div>
+
+            <h2>Food and Snacks</h2>
+            <div class="card-grid">
+                <div class="menu-card">
+                    <h3>Pizza</h3>
+                    <p>Cheesy and delicious pizza.</p>
+                    <p class="price">₱150</p>
+                </div>
+
+                <div class="menu-card">
+                    <h3>Fries</h3>
+                    <p>Crispy golden potato fries.</p>
+                    <p class="price">₱75</p>
+                </div>
+
+                <div class="menu-card">
+                    <h3>Sandwich</h3>
+                    <p>A tasty and filling snack.</p>
+                    <p class="price">₱95</p>
+                </div>
+
+                <div class="menu-card">
+                    <h3>Chicken Wings</h3>
+                    <p>Flavorful chicken wings.</p>
+                    <p class="price">₱160</p>
+                </div>
+            </div>
+
+           
+
+        </section>
+    </main>
+
+    <footer>
+        <p>Mr. Beans Cafe.</p>
+    </footer>
+
+</body>
+</html>
